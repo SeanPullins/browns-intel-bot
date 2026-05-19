@@ -1,0 +1,43 @@
+min_score: 8
+ollama_model: "llama3.1:8b"
+ai_item_limit: 25
+youtube_limit_per_search: 8
+max_article_chars: 7000
+
+rss_sources:
+  - name: "Google News - Cleveland Browns"
+    url: "https://news.google.com/rss/search?q=%22Cleveland%20Browns%22%20when%3A3d&hl=en-US&gl=US&ceid=US:en"
+    limit: 30
+
+  - name: "Google News - Browns QB Room"
+    url: "https://news.google.com/rss/search?q=%22Cleveland%20Browns%22%20quarterback%20OR%20QB%20OR%20Shedeur%20OR%20Gabriel%20OR%20Flacco%20OR%20Pickett%20when%3A3d&hl=en-US&gl=US&ceid=US:en"
+    limit: 30
+
+  - name: "Google News - Browns Draft"
+    url: "https://news.google.com/rss/search?q=%22Cleveland%20Browns%22%20draft%20OR%20prospect%20OR%20mock%20draft%20when%3A7d&hl=en-US&gl=US&ceid=US:en"
+    limit: 30
+
+  - name: "Dawgs By Nature"
+    url: "https://www.dawgsbynature.com/rss/current.xml"
+    limit: 20
+
+  - name: "Browns Wire"
+    url: "https://brownswire.usatoday.com/feed/"
+    limit: 20
+
+podcast_searches:
+  - "Orange and Brown Talk Cleveland Browns"
+  - "Cleveland Browns Daily"
+  - "Locked On Browns"
+  - "Browns Wire podcast"
+  - "The Dawgs Cleveland Browns Podcast"
+
+podcast_feeds: []
+
+youtube_searches:
+  - "Cleveland Browns latest news"
+  - "Cleveland Browns quarterback battle"
+  - "Cleveland Browns Daily"
+  - "Orange and Brown Talk Browns"
+  - "Cleveland Browns draft prospects"
+  - "Dawgs By Nature Browns"
